@@ -1,4 +1,4 @@
-# Restaurant & Catering Relational Database (CSCI 331)
+# Restaurant & Catering Relational Database
 
 A relational database designed and implemented in **PostgreSQL** to manage a restaurant's menu, ingredient nutrition and allergen tracking, supplier sourcing, staff assignments, on-site dining events, and off-site catering deliveries.
 
