@@ -1,4 +1,7 @@
-# Project Overview: Restaurant & Catering Relational Database (CSCI 331)
+# Project Overview: Restaurant & Catering Relational Database
+
+In lieu of pasting the assignment PDF here, I have decided to simply summarize its requirements.
+This is not only to illustrate what was required, but also how my database exceeds the requirements.
 
 ## Objective
 The goal of this project is to design, normalize, implement, and populate a relational database for a restaurant. The system tracks menu dishes, ingredient nutrition and allergen data, unit-to-gram conversions, and large-scale catering events.
